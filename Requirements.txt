@@ -1,0 +1,2 @@
+# Compatibility entrypoint; pyproject.toml is canonical.
+-e .

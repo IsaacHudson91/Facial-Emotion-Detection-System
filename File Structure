@@ -1,0 +1,42 @@
+Facial-Emotion-Recognition-System/
+│
+├── artifacts/
+│   ├── models/
+│   └── logs/
+│
+├── configs/
+│   └── training_config.yaml
+│
+├── data/
+│   ├── README.md
+│   └── sample_images/
+│
+├── notebooks/
+│   └── exploratory_analysis.ipynb
+│
+├── src/
+│   ├── __init__.py
+│   ├── dataset.py
+│   ├── model.py
+│   ├── inference.py
+│   ├── evaluation.py
+│   └── utils.py
+│
+├── scripts/
+│   └── train.py
+│
+├── tests/
+│   ├── test_model.py
+│   ├── test_dataset.py
+│   └── test_inference.py
+│
+├── metrics/
+│   ├── confusion_matrix.png
+│   ├── classification_report.txt
+│   └── metrics.md
+│
+├── ethics.md
+├── system_design.md
+├── requirements.txt
+├── README.md
+└── LICENSE

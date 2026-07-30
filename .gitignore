@@ -1,0 +1,89 @@
+# ----------------------------------------------------
+# Python Artifacts
+# ----------------------------------------------------
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.DS_Store
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# ----------------------------------------------------
+# Environment Variables
+# ----------------------------------------------------
+# .env contains real secrets — never commit it.
+# Use .env.example as the committed template.
+.env
+.env.*
+!.env.example
+
+# ----------------------------------------------------
+# Build / Cache Files
+# ----------------------------------------------------
+*.log
+*.out
+*.tmp
+.cache/
+logs/
+
+# ----------------------------------------------------
+# PyTorch / Keras Model Weight Files
+# ----------------------------------------------------
+*.pth
+*.pt
+*.h5
+models/*.pth
+models/*.pt
+models/*.h5
+artifacts/models/*.pth
+artifacts/models/*.pt
+artifacts/models/*.h5
+
+# ----------------------------------------------------
+# Docker
+# ----------------------------------------------------
+docker-compose.override.yml
+*.pid
+
+# ----------------------------------------------------
+# OS / Editor Artifacts
+# ----------------------------------------------------
+Thumbs.db
+.idea/
+.vscode/
+
+# ----------------------------------------------------
+# ML Artifacts
+# ----------------------------------------------------
+mlruns/
+metrics/
+assets/
+
+# === Secrets & credentials (auto-added by batch manager) ===
+.env
+*.env
+*.env.*
+.env.local
+.env.production
+.env.staging
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+service-account*.json
+terraform.tfvars
+terraform.tfvars.json
+.kubeconfig
+kubeconfig
+# === End secrets ===
